@@ -16,7 +16,7 @@
 - 🛠 Tech Stack: **Vue.js / React**, **TypeScript**, **Laravel**, **Tailwind CSS**, **MySQL**
 - 🌱 Currently learning: **WebGL**, **Design Systems**, and **Advanced ARIA patterns**
 - 💬 Let's talk about: Frontend Architecture, UI/UX, and Open Source
-- 📫 Reach me: [alvino.satria@example.com](mailto:alvino.satria@example.com)
+- 📫 Reach me: 
 
 ---
 
